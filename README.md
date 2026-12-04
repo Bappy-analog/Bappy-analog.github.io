@@ -4,8 +4,7 @@
 
 Senior Analog Circuit Design Engineer at ULKASEMI PVT LTD (since May 2025). Previously Analog Circuit Design Engineer at Quest Global and Analog Mixed-Signal (AMS) IC Design Engineer at Neural Semiconductor Limited (4.5+ years of industry experience).
 
-[LinkedIn](https://www.linkedin.com/in/bappy-chandra-devnath-602427162/) · [Google Scholar](https://scholar.google.com/citations?user=Ald8LJAAAAAJ) · [ResearchGate](https://www.researchgate.net/profile/Bappy-Devnath) · [ORCID](https://orcid.org/0000-0003-2549-9082) · b.devnath20@gmail.com
-
+[LinkedIn](https://www.linkedin.com/in/bappy-chandra-devnath-602427162/) · [Google Scholar](https://scholar.google.com/citations?user=AId8LjAAAAAJ&hl=en) · [ResearchGate](https://www.researchgate.net/profile/Bappy-Devnath) · [ORCID](https://orcid.org/0000-0003-2549-9082) · [b.devnath20@gmail.com](mailto:b.devnath20@gmail.com)
 ---
 
 ## Research Interests
@@ -66,4 +65,4 @@ Analog, mixed-signal, and RF/mm-Wave integrated circuit design—spanning low-dr
 
 ## Contact
 
-**Email:** b.devnath20@gmail.com · **LinkedIn:** [bappy-chandra-devnath-602427162](https://www.linkedin.com/in/bappy-chandra-devnath-602427162/)
+**Email:** [b.devnath20@gmail.com](mailto:b.devnath20@gmail.com) · **LinkedIn:** [bappy-chandra-devnath-602427162](https://www.linkedin.com/in/bappy-chandra-devnath-602427162/)
