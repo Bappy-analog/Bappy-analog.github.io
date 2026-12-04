@@ -1,6 +1,6 @@
 # Bappy Chandra Devnath
 
-**Analog & RF IC Design Engineer** · Dhaka, Bangladesh
+**Analog IC Design Engineer** · Dhaka, Bangladesh
 
 Senior Analog Circuit Design Engineer at ULKASEMI PVT LTD (since May 2025). Previously Analog Circuit Design Engineer at Quest Global and Analog Mixed-Signal (AMS) IC Design Engineer at Neural Semiconductor Limited (4.5+ years of industry experience).
 
