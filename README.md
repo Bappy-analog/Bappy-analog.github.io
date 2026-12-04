@@ -8,7 +8,7 @@
 3. **[Voltage-Mode Bandgap Reference](project-3.md)** (180nm CMOS) — *Conference Submitted*
 4. **[150 mA Capless LDO](project-4.md)** (180nm CMOS) — *Conference Submitted*
 5. **[Voltage & Current-Mode BGR](project-5.md)** (55nm CMOS)
-6. **Low-Quiescent-Current LDOs** (55nm CMOS)
+6. **[Low-Quiescent-Current LDOs](project-6.md)** (55nm CMOS)
 7. **PMIC Protection: TSD, UVLO & OVLO** (180nm CMOS)
 8. **Delay Cell & Ring Oscillator** (28nm CMOS)
 9. **LVDS Post-Layout Optimization** (55nm CMOS)
