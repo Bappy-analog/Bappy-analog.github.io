@@ -29,16 +29,14 @@ Analog, mixed-signal, and RF/mm-Wave integrated circuit design—spanning low-dr
 
 * **[Voltage & Current-Mode Bandgap References](https://bappy-analog.github.io/project-5.html)** *(Commercial 55nm CMOS)* — Solo schematic design of a 1.8 V voltage-mode BGR (1.256 V, 2.49 mV drift) and a 1.2 V sub-1V Banba current-mode BGR (0.703 V, 34 nA drift).
 * **[Low-Quiescent-Current LDO Regulators](https://bappy-analog.github.io/project-6.html)** *(Commercial 55nm CMOS)* — Solo schematic design of 1.3 V (1.8 V domain, 65.6 µA I_Q) and 0.8 V (1.2 V domain, MOS-cap compensated) 1 mA LDOs across PVT corners.
-* **PMIC Protection Blocks: TSD, UVLO & OVLO** *(Commercial 180nm CMOS)* — Schematic design and corner verification of Thermal Shutdown (TSD) and Under/Over-Voltage Lockout circuits.
-* **Delay Cell & Ring Oscillator** *(Advanced-Node 28nm CMOS)* — Schematic design, pre-layout simulation, and DUT testbench development with I/O pad configurations.
-* **LVDS Driver Post-Layout Optimization** *(Commercial 55nm CMOS)* — Post-layout parasitic optimization, timing/skew tuning, and corner verification of a high-speed LVDS driver.
-* **Pipelined ADC AMS Verification** *(Commercial 55nm CMOS)* — Pre/post-layout corner and stress simulations plus Mixed-Signal (AMS) verification with Standard Delay Format (SDF) back-annotation.
+* **[PMIC Protection Blocks: TSD, UVLO & OVLO](https://bappy-analog.github.io/project-7.html)** *(Commercial 180nm CMOS)* — Schematic design and corner verification of Thermal Shutdown (TSD) and Under/Over-Voltage Lockout circuits.
+* **[Delay Cell & Ring Oscillator](https://bappy-analog.github.io/project-8.html)** *(Advanced-Node 28nm CMOS)* — Schematic design, pre-layout simulation, and PAD-aware DUT testbench development.
+* **[LVDS Driver Post-Layout Optimization](https://bappy-analog.github.io/project-9.html)** *(Commercial 55nm CMOS)* — Post-layout parasitic optimization, differential skew tuning, and corner verification of a high-speed LVDS driver.
+* **[Pipelined ADC AMS Verification](https://bappy-analog.github.io/project-10.html)** *(Commercial 55nm CMOS)* — Pre/post-layout corner and device-stress simulations plus Mixed-Signal (AMS) verification with SDF timing back-annotation.
 * **[Non-Isolated Buck LED Driver & Subblocks](https://bappy-analog.github.io/project-11.html)** *(180nm BCD / HV BiCMOS)* — Team lead for top-level integration, 5 V HV LDO generation, BGR + V2I bias distribution, and high-voltage power FET R_DS(on)/gate-capacitance characterization for a 16 W BCM buck LED driver.
-* **Doherty PA Adaptive Bias & Programmable LNA LDO** *(Commercial 55nm RFCMOS)* — Designed an adaptive bias circuit for a Doherty Power Amplifier (PAE, P1dB, IM3, stability K-factor, and LTE/802.11b EVM/ACPR system verification) and a high-PSRR programmable LDO for an LNA.
+* **[Doherty PA Adaptive Bias & Programmable LNA LDO](https://bappy-analog.github.io/project-12.html)** *(Commercial 55nm RFCMOS)* — Adaptive bias design for a Doherty PA (PAE, P1dB, IM3, K-factor, and LTE/802.11b EVM/ACPR system verification) and a high-PSRR programmable LDO for an LNA.
 * **[High-Speed VCSEL Driver Verification](https://bappy-analog.github.io/project-13.html)** *(130nm / 90nm BiCMOS)* — Full-chain post-layout (`R+C+CC` PEX) verification across 16 mode/PVT corners, characterizing 3–10 GHz return loss (`SDD11`/`SCC11`), PRBS-15 eye jitter (1.27–1.98 ps), and modulation/bias currents.
 * **[0.4 V LDO Regulator for SLVS Driver](https://bappy-analog.github.io/project-14.html)** *(45nm Generic PDK)* — Solo schematic design, NMOS/PMOS two-stage OTA stability analysis, and full physical layout (including multi-layer M1/M2/M3 power-grid pass-transistor array).
-
-*Foundry and proprietary PDK details are withheld under NDA; additional technical details are available upon request where permitted.*
 
 ---
 
