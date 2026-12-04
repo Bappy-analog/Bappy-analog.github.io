@@ -4,15 +4,15 @@
 **Timeline:** September 2026 – October 2026 | **Node:** 180nm CMOS | **Status:** Design + Layout *(Conference Submitted)*
 
 ## Overview
-Designed and verified a wide-supply ($2.0\text{ V} – 5.5\text{ V}$) voltage-mode bandgap reference (BGR) generating a stable ~$1.22\text{ V}$ output across $-40^\circ\text{C}$ to $125^\circ\text{C}$. The architecture combines a PTAT ($\Delta V_{BE}$) and CTAT ($V_{BE}$) core regulated by a two-stage OTA, supported by a self-biased startup circuit and constant-$g_m$ biasing network.
+Designed and verified a wide-supply (2.0 V – 5.5 V) voltage-mode bandgap reference (BGR) generating a stable ~1.22 V output across -40 °C to 125 °C. The architecture combines a PTAT (ΔV_BE) and CTAT (V_BE) core regulated by a two-stage OTA, supported by a self-biased startup circuit and constant-g_m biasing network.
 
-## Pre-Layout vs. Post-Layout Performance ($0.01086\text{ mm}^2$ Area)
+## Pre-Layout vs. Post-Layout Performance (0.01086 mm² Area)
 
-| Parameter | Target | Pre-Layout ($2\text{ V}$ / $5.5\text{ V}$ TT) | Post-Layout ($2\text{ V}$ / $5.5\text{ V}$ TT) |
+| Parameter | Target | Pre-Layout (2 V / 5.5 V TT) | Post-Layout (2 V / 5.5 V TT) |
 | :--- | :--- | :--- | :--- |
-| **Reference Voltage ($V_{REF}$)** | $1.20\text{ V}$ | $1.211\text{ V}$ / $1.211\text{ V}$ | $1.219\text{ V}$ / $1.219\text{ V}$ |
-| **PSRR @ $1\text{ kHz}$** | $\ge 50\text{ dB}$ | $63.99\text{ dB}$ / $68.00\text{ dB}$ | $59.72\text{ dB}$ / $61.67\text{ dB}$ |
-| **PSRR @ $10\text{ kHz}$** | $\ge 30\text{ dB}$ | $46.81\text{ dB}$ / $48.49\text{ dB}$ | $40.69\text{ dB}$ / $42.11\text{ dB}$ |
-| **Temp. Coefficient (TC)** | $\le 20\text{ ppm}/^\circ\text{C}$ | $10.41$ / $9.41\text{ ppm}/^\circ\text{C}$ | $9.11$ / $10.56\text{ ppm}/^\circ\text{C}$ |
-| **Startup Time** | $\le 10\text{ }\mu\text{s}$ | $1.60\text{ }\mu\text{s}$ / $0.77\text{ }\mu\text{s}$ | $1.64\text{ }\mu\text{s}$ / $0.80\text{ }\mu\text{s}$ |
-| **Quiescent Power** | $\le 250 / 600\text{ }\mu\text{W}$ | $148.7\text{ }\mu\text{W}$ / $500.7\text{ }\mu\text{W}$ | $146.1\text{ }\mu\text{W}$ / $489.7\text{ }\mu\text{W}$ |
+| **Reference Voltage (V_REF)** | 1.20 V | 1.211 V / 1.211 V | 1.219 V / 1.219 V |
+| **PSRR @ 1 kHz** | ≥ 50 dB | 63.99 dB / 68.00 dB | 59.72 dB / 61.67 dB |
+| **PSRR @ 10 kHz** | ≥ 30 dB | 46.81 dB / 48.49 dB | 40.69 dB / 42.11 dB |
+| **Temp. Coefficient (TC)** | ≤ 20 ppm/°C | 10.41 / 9.41 ppm/°C | 9.11 / 10.56 ppm/°C |
+| **Startup Time** | ≤ 10 µs | 1.60 µs / 0.77 µs | 1.64 µs / 0.80 µs |
+| **Quiescent Power** | ≤ 250 / 600 µW | 148.7 µW / 500.7 µW | 146.1 µW / 489.7 µW |
