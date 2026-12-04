@@ -4,7 +4,12 @@
 **Timeline:** September 2026 – October 2026 | **Node:** 180nm CMOS | **Status:** Design + Layout *(Conference Submitted)*
 
 ## Overview
-Designed and verified a wide-supply (2.0 V – 5.5 V) voltage-mode bandgap reference (BGR) generating a stable ~1.22 V output across -40 °C to 125 °C. The architecture combines a PTAT (ΔV_BE) and CTAT (V_BE) core regulated by a two-stage OTA, supported by a self-biased startup circuit and constant-g_m biasing network.
+Designed and verified a wide-supply (2.0 V – 5.5 V) voltage-mode bandgap reference (BGR) generating a stable ~1.22 V output across -40 °C to 125 °C. The architecture combines a PTAT (ΔV_BE) and CTAT (V_BE) core regulated by a high-gain two-stage OTA and stabilized by a supply-independent beta-multiplier constant-g_m biasing network.
+
+## My Contributions
+* **Main BGR Core & Error Amplifier:** Architected and sized the PTAT/CTAT diode-resistor core and two-stage OTA to achieve a low temperature coefficient (< 11 ppm/°C typical) and high PSRR (> 59 dB at 1 kHz) across the full 2.0 V – 5.5 V supply range.
+* **Beta-Multiplier Constant-g_m Biasing:** Designed the supply-independent constant-transconductance biasing circuit to stabilize OTA loop gain and operating points across PVT corners.
+* **Collaborative Scope:** Co-authors implemented the startup circuit, completed the physical layout (0.01086 mm²), and prepared the conference manuscript.
 
 ## Pre-Layout vs. Post-Layout Performance (0.01086 mm² Area)
 
