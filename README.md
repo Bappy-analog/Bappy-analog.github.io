@@ -13,7 +13,7 @@
 8. **Delay Cell & Ring Oscillator** (28nm CMOS)
 9. **LVDS Post-Layout Optimization** (55nm CMOS)
 10. **Pipelined ADC AMS Verification** (55nm CMOS)
-11. **Buck-Based LED Driver Subblocks** (180nm BCD)
+11. **[Buck-Based LED Driver Subblocks](project-11.md)** (180nm BCD)
 12. **Doherty PA Adaptive Bias & LNA LDO** (55nm RFCMOS)
 13. **VCSEL Driver Verification** (130nm / 90nm CMOS)
 14. **0.4V LDO for SLVS Driver** (45nm Generic)
