@@ -1,0 +1,68 @@
+# Bappy Chandra Devnath
+
+**Analog & RF IC Design Engineer** · Dhaka, Bangladesh
+
+Senior Analog Circuit Design Engineer at ULKASEMI PVT LTD (since May 2025). Previously Analog Circuit Design Engineer at Quest Global and Analog Mixed-Signal (AMS) IC Design Engineer at Neural Semiconductor Limited (4.5+ years of industry experience).
+
+[LinkedIn](https://www.linkedin.com/in/bappy-chandra-devnath-602427162/) · [Google Scholar](https://scholar.google.com/citations?user=AId8LjAAAAAJ&hl=en) · [ResearchGate](https://www.researchgate.net/profile/Bappy-Devnath) · [ORCID](https://orcid.org/0000-0003-2549-9082) · [b.devnath20@gmail.com](mailto:b.devnath20@gmail.com)
+---
+
+## Research Interests
+
+Analog, mixed-signal, and RF/mm-Wave integrated circuit design—spanning low-dropout regulators (LDOs), sub-1V bandgap voltage references, continuous-time Gm-C filters, high-speed transceivers, and power-amplifier biasing/supply blocks across advanced and mature CMOS/BiCMOS nodes.
+
+---
+
+## Selected Research & Open-PDK Projects
+
+| Project | Technology | Status |
+| :--- | :--- | :--- |
+| **[Wide-Supply (2V–5.5V) Voltage-Mode Bandgap Reference](https://bappy-analog.github.io/project-3.html)**<br>*PTAT/CTAT core, two-stage OTA, beta-multiplier bias; 10.4 ppm/°C TC, 64 dB PSRR @ 1 kHz* | 180nm CMOS | Conference Submitted |
+| **[Wide-Input-Range 150 mA Capless LDO](https://bappy-analog.github.io/project-4.html)**<br>*Dual-pass-device + bleeder topology with integrated BGR; 74.2 dB PSRR, 0.009 mV load reg.* | 180nm CMOS | Conference Submitted |
+| **5.5 GHz Inductively Degenerated Cascode LNA**<br>*On-chip EM-modeled inductors, input/output matching, NF & linearity optimization* | SKY130 | Ongoing |
+| **5 MHz 2nd-Order Tow-Thomas Gm-C Biquad Filter**<br>*Programmable transconductors with PVT replica biasing and Monte Carlo verification* | SKY130 / GF180MCU | Ongoing |
+
+---
+
+## Industry IC Design & Verification Experience
+
+* **[Voltage & Current-Mode Bandgap References](https://bappy-analog.github.io/project-5.html)** *(Commercial 55nm CMOS)* — Solo schematic design of a 1.8 V voltage-mode BGR (1.256 V, 2.49 mV drift) and a 1.2 V sub-1V Banba current-mode BGR (0.703 V, 34 nA drift).
+* **[Low-Quiescent-Current LDO Regulators](https://bappy-analog.github.io/project-6.html)** *(Commercial 55nm CMOS)* — Solo schematic design of 1.3 V (1.8 V domain, 65.6 µA I_Q) and 0.8 V (1.2 V domain, MOS-cap compensated) 1 mA LDOs across PVT corners.
+* **[PMIC Protection Blocks: TSD, UVLO & OVLO](https://bappy-analog.github.io/project-7.html)** *(Commercial 180nm CMOS)* — Schematic design and corner verification of Thermal Shutdown (TSD) and Under/Over-Voltage Lockout circuits.
+* **[Delay Cell & Ring Oscillator](https://bappy-analog.github.io/project-8.html)** *(Advanced-Node 28nm CMOS)* — Schematic design, pre-layout simulation, and PAD-aware DUT testbench development.
+* **[LVDS Driver Post-Layout Optimization](https://bappy-analog.github.io/project-9.html)** *(Commercial 55nm CMOS)* — Post-layout parasitic optimization, differential skew tuning, and corner verification of a high-speed LVDS driver.
+* **[Pipelined ADC AMS Verification](https://bappy-analog.github.io/project-10.html)** *(Commercial 55nm CMOS)* — Pre/post-layout corner and device-stress simulations plus Mixed-Signal (AMS) verification with SDF timing back-annotation.
+* **[Non-Isolated Buck LED Driver & Subblocks](https://bappy-analog.github.io/project-11.html)** *(180nm BCD / HV BiCMOS)* — Team lead for top-level integration, 5 V HV LDO generation, BGR + V2I bias distribution, and high-voltage power FET R_DS(on)/gate-capacitance characterization for a 16 W BCM buck LED driver.
+* **[Doherty PA Adaptive Bias & Programmable LNA LDO](https://bappy-analog.github.io/project-12.html)** *(Commercial 55nm RFCMOS)* — Adaptive bias design for a Doherty PA (PAE, P1dB, IM3, K-factor, and LTE/802.11b EVM/ACPR system verification) and a high-PSRR programmable LDO for an LNA.
+* **[High-Speed VCSEL Driver Verification](https://bappy-analog.github.io/project-13.html)** *(130nm / 90nm BiCMOS)* — Full-chain post-layout (`R+C+CC` PEX) verification across 16 mode/PVT corners, characterizing 3–10 GHz return loss (`SDD11`/`SCC11`), PRBS-15 eye jitter (1.27–1.98 ps), and modulation/bias currents.
+* **[0.4 V LDO Regulator for SLVS Driver](https://bappy-analog.github.io/project-14.html)** *(45nm Generic PDK)* — Solo schematic design, NMOS/PMOS two-stage OTA stability analysis, and full physical layout (including multi-layer M1/M2/M3 power-grid pass-transistor array).
+
+---
+
+## Technical Skills
+
+* **EDA & Simulation:** Cadence Virtuoso, Spectre, Spectre RF, ADE Explorer / XL, AMS Designer, EMX, HSPICE, LTspice, xschem, ngspice, MATLAB
+* **PDKs & Nodes:** SKY130 (130nm), GF180MCU (180nm), Generic 45nm (`gpdk45`), plus commercial CMOS, RFCMOS, BiCMOS, and HV BCD processes (28nm – 180nm, withheld under NDA)
+* **Verification & Layout:** Full-custom analog layout, DRC, LVS, ERC, RC/CC PEX extraction, PVT corner analysis, Monte Carlo mismatch, and device stress verification
+
+---
+
+## Education
+
+* **M.Sc. in Electrical and Electronic Engineering (EEE)** — Ahsanullah University of Science and Technology (AUST), Dhaka, Bangladesh *(2021 · CGPA: 4.00 / 4.00)*
+* **B.Sc. in Electrical and Electronic Engineering (EEE)** — Ahsanullah University of Science and Technology (AUST), Dhaka, Bangladesh *(2017)*
+
+---
+
+## Selected Publications
+
+1. **B. C. Devnath** and S. N. Biswas, *"4-bit Wallace and Dadda multiplier design using novel hybrid 3-2 Counter,"* 2nd International Conference on Advanced Information and Communication Technology (ICAICT), pp. 189–194, Nov. 2020. [DOI](https://doi.org/10.1109/ICAICT51780.2020.9333511)
+2. **B. C. Devnath** and S. N. Biswas, *"An Energy-Efficient Full-Adder Design Using Pass Transistor Logic,"* International Conference on Innovation in Engineering and Technology (ICIET), pp. 23–24, 2019. [DOI](https://doi.org/10.1109/ICIET48527.2019.9290550)
+3. **B. C. Devnath** and S. N. Biswas, *"MOSFET-like Carbon Nanotube Field Effect Transistor based Full Adder Design,"* 1st International Conference on Advances in Science, Engineering and Robotics Technology (ICASERT), 2019. [DOI](https://doi.org/10.1109/ICASERT.2019.8934521)
+4. **B. C. Devnath** and S. N. Biswas, *"Low Power Full Adder Design Using PTM Transistor Model,"* Carpathian Journal of Electronic and Computer Engineering, vol. 12, no. 2, pp. 15–20, 2019. [PDF](https://ieec.utcluj.ro/cjece/vol/12-2019/2/03-cjece-2019-0002.pdf)
+
+---
+
+## Contact
+
+**Email:** [b.devnath20@gmail.com](mailto:b.devnath20@gmail.com) · **LinkedIn:** [bappy-chandra-devnath-602427162](https://www.linkedin.com/in/bappy-chandra-devnath-602427162/)
