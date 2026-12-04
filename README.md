@@ -5,7 +5,7 @@
 ## My IC Design Projects
 1. **5.5 GHz Cascode LNA** (SKY130) — *Ongoing*
 2. **5 MHz Gm-C Biquad Filter** (SKY130 / GF180MCU) — *Ongoing*
-3. **Voltage-Mode Bandgap Reference** (180nm CMOS) — *Conference Submitted*
+3. **[Voltage-Mode Bandgap Reference](project-3.md)** (180nm CMOS) — *Conference Submitted*
 4. **150 mA Capless LDO** (180nm CMOS) — *Conference Submitted*
 5. **Voltage & Current-Mode BGR** (55nm CMOS)
 6. **Low-Quiescent-Current LDOs** (55nm CMOS)
