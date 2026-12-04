@@ -7,7 +7,7 @@
 2. **5 MHz Gm-C Biquad Filter** (SKY130 / GF180MCU) — *Ongoing*
 3. **[Voltage-Mode Bandgap Reference](project-3.md)** (180nm CMOS) — *Conference Submitted*
 4. **[150 mA Capless LDO](project-4.md)** (180nm CMOS) — *Conference Submitted*
-5. **Voltage & Current-Mode BGR** (55nm CMOS)
+5. **[Voltage & Current-Mode BGR](project-5.md)** (55nm CMOS)
 6. **Low-Quiescent-Current LDOs** (55nm CMOS)
 7. **PMIC Protection: TSD, UVLO & OVLO** (180nm CMOS)
 8. **Delay Cell & Ring Oscillator** (28nm CMOS)
