@@ -24,7 +24,7 @@ Analog, mixed-signal, and RF/mm-Wave integrated circuit design, including low-dr
 | **[Wide-Supply (2V–5.5V) Voltage-Mode Bandgap Reference](https://bappy-analog.github.io/project-3.html)**<br>*PTAT/CTAT core, two-stage OTA, beta-multiplier bias; 10.4 ppm/°C TC, 64 dB PSRR @ 1 kHz* | 180nm CMOS | Conference Submitted |
 | **[Wide-Input-Range 150 mA Capless LDO](https://bappy-analog.github.io/project-4.html)**<br>*Dual-pass-device + bleeder topology with integrated BGR; 74.2 dB PSRR, 0.009 mV load reg.* | 180nm CMOS | Conference Submitted |
 | **5.5 GHz Inductively Degenerated Cascode LNA**<br>*On-chip EM-modeled inductors, input/output matching, NF & linearity optimization* | SKY130 | Ongoing |
-| **5 MHz 2nd-Order Tow-Thomas Gm-C Biquad Filter**<br>*Programmable transconductors with PVT replica biasing and Monte Carlo verification* | SKY130 / GF180MCU | Ongoing |
+| **[5 MHz 2nd-Order Tow-Thomas Gm-C Biquad Filter](https://bappy-analog.github.io/project-2.html)**<br>*3.3 V core schematic completed & 7-corner verified; programmable cap bank & layout planned* | SKY130 (3.3 V) | Schematic Done *(Cap Bank & Layout Next)* |
 
 ---
 
