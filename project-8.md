@@ -1,7 +1,7 @@
 [← Back to All Projects](README.md)
 
 # Advanced-Node Delay Cell & Ring Oscillator Characterization
-**Timeline:** October 2025 – April 2026 | **Node:** 28nm Commercial CMOS | **Status:** Pre-Layout Design & PAD-Aware Testbench Verification *(NDA-Sanitized Summary)*
+**Timeline:** October 2025 – April 2026 | **Node:** 28nm Commercial CMOS | **Status:** Pre-Layout Design & PAD-Aware Testbench Verification.
 
 ## Overview
 Designed and characterized tunable delay cells and ring oscillator structures in an advanced 28nm CMOS process, incorporating realistic package and I/O PAD parasitic configurations into the Device-Under-Test (DUT) verification environment.
