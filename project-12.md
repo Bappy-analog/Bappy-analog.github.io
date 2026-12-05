@@ -1,7 +1,7 @@
 [← Back to All Projects](README.md)
 
 # Doherty Power Amplifier Adaptive Bias & Programmable LNA LDO
-**Timeline:** January 2023 – July 2023 | **Node:** 55nm Commercial RFCMOS | **Status:** RF/Analog Subblock Design & System-Level Verification *(NDA-Sanitized Summary)*
+**Timeline:** January 2023 – July 2023 | **Node:** 55nm Commercial RFCMOS | **Status:** RF/Analog Subblock Design & System-Level Verification.
 
 ## Overview
 Designed and verified critical power-management and RF biasing subblocks for a wireless transceiver front-end in 55nm RFCMOS—comprising an adaptive biasing circuit for a Doherty Power Amplifier (PA) and a low-quiescent-current, high-PSRR programmable LDO dedicated to supplying a Low-Noise Amplifier (LNA).
