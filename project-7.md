@@ -1,7 +1,7 @@
 [← Back to All Projects](README.md)
 
 # PMIC Protection & Supervisory Blocks: TSD, UVLO & OVLO
-**Timeline:** July 2026 – August 2026 | **Node:** 180nm Commercial CMOS | **Status:** Schematic Design & Corner Verification *(NDA-Sanitized Summary)*
+**Timeline:** July 2026 – August 2026 | **Node:** 180nm Commercial CMOS | **Status:** Schematic Design & Corner Verification.
 
 ## Overview
 Designed and verified essential Power Management IC (PMIC) protection and supervisory circuits—comprising a Thermal Shutdown (TSD) local temperature sensor, Under-Voltage Lockout (UVLO), and Over-Voltage Lockout (OVLO)—to safeguard analog and power domains against thermal runaway and supply transients.
