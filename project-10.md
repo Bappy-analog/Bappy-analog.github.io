@@ -1,7 +1,7 @@
 [← Back to All Projects](README.md)
 
 # High-Performance Pipelined ADC Mixed-Signal (AMS) & Stress Verification
-**Timeline:** August 2024 – March 2025 | **Node:** 55nm Commercial CMOS | **Status:** Pre/Post-Layout Stress & AMS Verification *(NDA-Sanitized Summary)*
+**Timeline:** August 2024 – March 2025 | **Node:** 55nm Commercial CMOS | **Status:** Pre/Post-Layout Stress & AMS Verification.
 
 ## Overview
 Conducted comprehensive pre-layout, post-layout, device reliability stress, and Analog Mixed-Signal (AMS) verification for a high-performance Pipelined Analog-to-Digital Converter (ADC) IP in 55nm CMOS.
