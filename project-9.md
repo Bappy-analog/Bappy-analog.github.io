@@ -1,7 +1,7 @@
 [← Back to All Projects](README.md)
 
 # High-Speed LVDS Driver Post-Layout Optimization
-**Timeline:** May 2025 – October 2025 | **Node:** 55nm Commercial CMOS | **Status:** Post-Layout Parasitic & Timing Optimization *(NDA-Sanitized Summary)*
+**Timeline:** May 2025 – October 2025 | **Node:** 55nm Commercial CMOS | **Status:** Post-Layout Parasitic & Timing Optimization.
 
 ## Overview
 Executed post-layout optimization and parasitic closure for a high-speed Low-Voltage Differential Signaling (LVDS) line driver in 55nm CMOS, ensuring differential signal integrity, common-mode stability, and rise/fall symmetry under extracted layout parasitics.
