@@ -67,9 +67,9 @@ Analog, mixed-signal, and RF/mm-Wave integrated circuit design, including low-dr
 ### Submitted / Under Review
 
 <!-- EDIT: fill in exact titles, venue, and year. Remove this section if you prefer not to list unpublished work. -->
-1. **B. C. Devnath** et al., *"[Title: wide-supply voltage-mode bandgap reference in 180nm CMOS]"*, [Conference name], submitted [year]. Under review.
-2. **B. C. Devnath** et al., *"[Title: wide-input-range 150 mA capless LDO in 180nm CMOS]"*, [Conference name], submitted [year]. Under review.
-3. **B. C. Devnath** et al., *"[Title: Analytical Modeling of Finite-Q Chip-Boundary Input Matching, Solvability Limits, and EM-Simulated Cascode LNA Design at 5.5 GHz in 45-nm CMOS Technology]"*, [Conference name], submitted [year]. Under review.
+1. **B. C. Devnath** et al., *"wide-supply voltage-mode bandgap reference in 180nm CMOS"*, Conference submitted. Under review.
+2. **B. C. Devnath** et al., *"wide-input-range 150 mA capless LDO in 180nm CMOS"*, Conference submitted. Under review.
+3. **B. C. Devnath** et al., *"Analytical Modeling of Finite-Q Chip-Boundary Input Matching, Solvability Limits, and EM-Simulated Cascode LNA Design at 5.5 GHz in 45-nm CMOS Technology"*, Conference submitted. Under review.
 
 ### Published
 
