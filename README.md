@@ -21,8 +21,8 @@ Analog, mixed-signal, and RF/mm-Wave integrated circuit design, including low-dr
 
 | Project | Technology | Status |
 | :--- | :--- | :--- |
-| **[Wide-Supply (2V–5.5V) Voltage-Mode Bandgap Reference](https://bappy-analog.github.io/project-3.html)**<br>*PTAT/CTAT core, two-stage OTA, beta-multiplier bias* | 180nm | Under review |
-| **[Wide-Input-Range 150 mA Capless LDO](https://bappy-analog.github.io/project-4.html)**<br>*Dual-pass-device + bleeder topology with integrated BGR* | 180nm | Under review |
+| **[Wide-Supply (2V–5.5V) Voltage-Mode Bandgap Reference](https://bappy-analog.github.io/project-3.html)**<br>*PTAT/CTAT core, two-stage OTA, beta-multiplier bias* | 180 nm | Paper under review |
+| **[Wide-Input-Range 150 mA Capless LDO](https://bappy-analog.github.io/project-4.html)**<br>*Dual-pass-device + bleeder topology with integrated BGR* | 180 nm | Paper under review |
 | **[5.5 GHz Inductively Degenerated Cascode LNA](https://bappy-analog.github.io/project-1.html)**<br>*Independent RF IC design with lossy-inductor modeling & EMX-extracted spirals (details withheld during review)* | GPDK045 (45 nm CMOS) | Paper Under Review |
 | **[5 MHz 2nd-Order Tow-Thomas Gm-C Biquad Filter](https://bappy-analog.github.io/project-2.html)**<br>*3.3 V core schematic completed & 7-corner verified; programmable cap bank & layout planned* | SKY130 (3.3 V) | Schematic Done *(Cap Bank & Layout Next)* |
 
@@ -62,13 +62,18 @@ Analog, mixed-signal, and RF/mm-Wave integrated circuit design, including low-dr
 
 * **Electromagnetic Simulations Using the EMX Solver vEMX2023.2 (Online)** — Cadence Training Services *(Course Completed Jan. 20, 2026)* · [Credly-Verified Exam Badge](https://www.credly.com/badges/621fe47d-bd30-4da6-9649-b954d1c5e630)
 
+---
+
 ## Publications
 
 ### Submitted / Under Review
 
-1. **B. C. Devnath** et al., *"BGR design paper"*, Conference submitted. Under review.
-2. **B. C. Devnath** et al., *"LDO design paper"*, Conference submitted. Under review.
-3. **B. C. Devnath** et al., *"RF LNA design paper"*, Conference submitted. Under review.
+### Submitted / Under Review
+1. **B. C. Devnath** et al., Bandgap voltage reference design *(180 nm CMOS)* — conference manuscript under review.
+2. **B. C. Devnath** et al., Low-dropout (LDO) regulator design *(180 nm CMOS)* — conference manuscript under review.
+3. **B. C. Devnath**, 5.5 GHz RF low-noise amplifier design *(45 nm CMOS)* — conference manuscript under review.
+
+---
 
 ### Published
 
