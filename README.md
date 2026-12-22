@@ -23,7 +23,7 @@ Analog, mixed-signal, and RF/mm-Wave integrated circuit design, including low-dr
 | :--- | :--- | :--- |
 | **[Wide-Supply (2V–5.5V) Voltage-Mode Bandgap Reference](https://bappy-analog.github.io/project-3.html)**<br>*PTAT/CTAT core, two-stage OTA, beta-multiplier bias; 10.4 ppm/°C TC, 64 dB PSRR @ 1 kHz* | 180nm CMOS | Conference Submitted |
 | **[Wide-Input-Range 150 mA Capless LDO](https://bappy-analog.github.io/project-4.html)**<br>*Dual-pass-device + bleeder topology with integrated BGR; 74.2 dB PSRR, 0.009 mV load reg.* | 180nm CMOS | Conference Submitted |
-| **5.5 GHz Inductively Degenerated Cascode LNA**<br>*On-chip EM-modeled inductors, input/output matching, NF & linearity optimization* | SKY130 | Ongoing |
+| **[5.5 GHz Inductively Degenerated Cascode LNA](https://bappy-analog.github.io/project-1.html)**<br>*Exact finite-Q chip-boundary synthesis, EMX spirals & mirror bias; 17.41 dB S21, 1.434 dB NF, 5-corner PVT verified* | GPDK045 (45 nm CMOS) | Paper Submitted *(Under Review)* |
 | **[5 MHz 2nd-Order Tow-Thomas Gm-C Biquad Filter](https://bappy-analog.github.io/project-2.html)**<br>*3.3 V core schematic completed & 7-corner verified; programmable cap bank & layout planned* | SKY130 (3.3 V) | Schematic Done *(Cap Bank & Layout Next)* |
 
 ---
@@ -65,6 +65,7 @@ Analog, mixed-signal, and RF/mm-Wave integrated circuit design, including low-dr
 <!-- EDIT: fill in exact titles, venue, and year. Remove this section if you prefer not to list unpublished work. -->
 1. **B. C. Devnath** et al., *"[Title: wide-supply voltage-mode bandgap reference in 180nm CMOS]"*, [Conference name], submitted [year]. Under review.
 2. **B. C. Devnath** et al., *"[Title: wide-input-range 150 mA capless LDO in 180nm CMOS]"*, [Conference name], submitted [year]. Under review.
+3. **B. C. Devnath** et al., *"[Title: Analytical Modeling of Finite-Q Chip-Boundary Input Matching, Solvability Limits, and EM-Simulated Cascode LNA Design at 5.5 GHz in 45-nm CMOS Technology]"*, [Conference name], submitted [year]. Under review.
 
 ### Published
 
