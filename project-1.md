@@ -17,6 +17,7 @@ Independently derived, modeled, and verified a narrowband 5.5 GHz inductively de
 > **Disclaimer 2 — AI-Assisted Presentation Slides:** Portions of the two presentation slide decks (Part 1 and Part 2) were generated with AI assistance and may contain minor typos or calculation errors. For exact equations, intermediate steps, and numerical verification, please refer to the author's **handwritten derivation PDFs and the final finite-Q chip-boundary handwritten calculation PDF**.
 
 > **Disclaimer 3 — AI-Assisted PCell Generation:** The custom parameterized cell (PCell) used in this project was designed with **Claude** (AI assistance), while the analytical derivations, EMX inductor extraction, schematic sizing, PVT corner signoff, and handwritten verification proofs were completed by the author.
+
 ---
 
 ## Supporting Documents & Verification Artifacts
