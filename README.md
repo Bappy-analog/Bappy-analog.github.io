@@ -66,7 +66,6 @@ Analog, mixed-signal, and RF/mm-Wave integrated circuit design, including low-dr
 
 ## Publications
 
-### Submitted / Under Review
 
 ### Submitted / Under Review
 1. **B. C. Devnath** et al., Bandgap voltage reference design *(180 nm CMOS)* — conference manuscript under review.
