@@ -18,8 +18,8 @@ My background is in analog biasing, power management, and verification across co
 | Project | Technology | Status |
 | :--- | :--- | :--- |
 | **[5.5 GHz Inductively Degenerated Cascode LNA](https://bappy-analog.github.io/project-1.html)**<br>*Independent RF IC design with lossy-inductor modeling & EMX-extracted spirals (details withheld during review)* | GPDK045 (45 nm CMOS) | Paper Under Review |
-| **[Wide-Supply (2V–5.5V) Voltage-Mode Bandgap Reference](https://bappy-analog.github.io/project-3.html)**<br>*PTAT/CTAT core, two-stage OTA, beta-multiplier bias* | 180nm | Under review |
-| **[Wide-Input-Range 150 mA Capless LDO](https://bappy-analog.github.io/project-4.html)**<br>*Dual-pass-device + bleeder topology with integrated BGR* | 180nm | Under review |
+| **[Wide-Supply (2V–5.5V) Voltage-Mode Bandgap Reference](https://bappy-analog.github.io/project-3.html)**<br>*PTAT/CTAT core, two-stage OTA, beta-multiplier bias* | 180nm | Paper under review |
+| **[Wide-Input-Range 150 mA Capless LDO](https://bappy-analog.github.io/project-4.html)**<br>*Dual-pass-device + bleeder topology with integrated BGR* | 180nm | Paper under review |
 | **[5 MHz 2nd-Order Tow-Thomas Gm-C Biquad Filter](https://bappy-analog.github.io/project-2.html)**<br>*3.3 V core schematic completed & 7-corner verified; programmable cap bank & layout planned* | SKY130 (3.3 V) | Schematic Done *(Cap Bank & Layout Next)* |
 
 ---
@@ -27,7 +27,7 @@ My background is in analog biasing, power management, and verification across co
 ## Industry IC Design & Verification Experience
 
 * **[Voltage & Current-Mode Bandgap References](https://bappy-analog.github.io/project-5.html)** *(Commercial 55nm CMOS)*: solo schematic design of a 1.8 V voltage-mode BGR (1.256 V, 2.49 mV drift) and a 1.2 V sub-1V Banba current-mode BGR (0.703 V, 34 nA drift).
-* **[Low-Quiescent-Current LDO Regulators](https://bappy-analog.github.io/project-6.html)** *(Commercial 55nm CMOS)*: solo schematic design of 1.3 V (1.8 V domain, 65.6 µA I_Q) and 0.8 V (1.2 V domain, MOS-cap compensated) 1 mA LDOs across PVT corners.
+* **[Low-Quiescent-Current LDO Regulators](https://bappy-analog.github.io/project-6.html)** *(Commercial 55nm CMOS)*: solo schematic design of 1.3 V (1.8 V domain, 65.6 µA I<sub>Q</sub>) and 0.8 V (1.2 V domain, MOS-cap compensated) 1 mA LDOs across PVT corners.
 * **[PMIC Protection Blocks: TSD, UVLO & OVLO](https://bappy-analog.github.io/project-7.html)** *(Commercial 180nm CMOS)*: schematic design and corner verification of Thermal Shutdown (TSD) and Under/Over-Voltage Lockout circuits.
 * **[Delay Cell & Ring Oscillator](https://bappy-analog.github.io/project-8.html)** *(Advanced-Node 28nm CMOS)*: schematic design, pre-layout simulation, and PAD-aware DUT testbench development.
 * **[LVDS Driver Post-Layout Optimization](https://bappy-analog.github.io/project-9.html)** *(Commercial 55nm CMOS)*: post-layout parasitic optimization, differential skew tuning, and corner verification of a high-speed LVDS driver.
@@ -67,8 +67,6 @@ My background is in analog biasing, power management, and verification across co
 1. **B. C. Devnath** et al., Bandgap voltage reference design *(180 nm CMOS)* — conference manuscript under review.
 2. **B. C. Devnath** et al., Low-dropout (LDO) regulator design *(180 nm CMOS)* — conference manuscript under review.
 3. **B. C. Devnath**, 5.5 GHz RF low-noise amplifier design *(45 nm CMOS)* — conference manuscript under review.
-
----
 
 ### Published
 
