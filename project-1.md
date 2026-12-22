@@ -1,7 +1,7 @@
 [← Back to All Projects](README.md)
 
 # 5.5 GHz Inductively Degenerated Cascode Low-Noise Amplifier (LNA)
-**Timeline:** November 2026 – December 2026 | **Node:** GPDK045 (45 nm Generic CMOS PDK) | **Status:** Analytical Modeling, EMX & Pre-Layout Signoff *(Solo Project — Conference Paper Submitted, Under Review)*
+**Timeline:** November 2026 – December 2026 | **Node:** GPDK045 (45 nm Generic CMOS PDK) | **Status:** Independent Research — Analytical Modeling, EMX & Pre-Layout Signoff *(Solo Project — Conference Paper Submitted, Under Review)*
 
 ## Overview
 Independently derived, modeled, and verified a narrowband 5.5 GHz inductively degenerated common-source cascode Low-Noise Amplifier (LNA) in GPDK045 (45 nm CMOS) operating at `VDD = 1.0 V` and `ILNA = 2.5 mA`. The work presents a non-iterative, exact finite-Q closed-form input matching synthesis partitioned across the physical IC chip boundary (off-chip gate inductor `Lg` with `Qg = 40`, grounded input bondpad capacitance `Cpad,in = 50.0 fF`, and on-chip degeneration inductor `Ls` with `Qs = 10`), validated against Cadence Spectre simulations with EMX-extracted on-chip spiral inductors, PDK MIM/poly passives, and a two-stage current-mirror bias network.
@@ -16,6 +16,7 @@ Independently derived, modeled, and verified a narrowband 5.5 GHz inductively de
 
 > **Disclaimer 2 — AI-Assisted Presentation Slides:** Portions of the two presentation slide decks (Part 1 and Part 2) were generated with AI assistance and may contain minor typos or calculation errors. For exact equations, intermediate steps, and numerical verification, please refer to the author's **handwritten derivation PDFs and the final finite-Q chip-boundary handwritten calculation PDF**.
 
+> **Disclaimer 3 — AI-Assisted PCell Generation:** The custom parameterized cell (PCell) used in this project was designed with **Claude** (AI assistance), while the analytical derivations, EMX inductor extraction, schematic sizing, PVT corner signoff, and handwritten verification proofs were completed by the author.
 ---
 
 ## Supporting Documents & Verification Artifacts
@@ -107,3 +108,4 @@ Independently derived, modeled, and verified a narrowband 5.5 GHz inductively de
 ## Scope Note & Future Work
 * **Double-Blind Compliance:** The submitted conference manuscript PDF and venue details are omitted here until peer review concludes.
 * **Future Continuation:** Power-Constrained Simultaneous Noise and Input Matching (PCSNIM) optimization and full-chip custom RF layout are planned as follow-up extensions.
+* **Project Origin:** Conducted independently as self-directed RF IC research outside of employer engagements, using the generic GPDK045 PDK with no proprietary foundry or client IP.

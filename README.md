@@ -58,6 +58,10 @@ Analog, mixed-signal, and RF/mm-Wave integrated circuit design, including low-dr
 
 ---
 
+## Certifications & Training
+
+* **Electromagnetic Simulations Using the EMX Solver vEMX2023.2 (Online)** — Cadence Training Services *(Course Completed Jan. 20, 2026)* · [Credly-Verified Exam Badge](https://www.credly.com/badges/621fe47d-bd30-4da6-9649-b954d1c5e630)
+
 ## Publications
 
 ### Submitted / Under Review
