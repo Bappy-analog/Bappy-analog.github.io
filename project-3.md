@@ -9,9 +9,9 @@ Designed and verified a wide-supply (2.0 V – 5.5 V) voltage-mode bandgap refer
 ## My Contributions
 * **Main BGR Core & Error Amplifier:** Architected and sized the PTAT/CTAT diode-resistor core and two-stage OTA to achieve a low temperature coefficient (< 11 ppm/°C typical) and high PSRR (> 59 dB at 1 kHz) across the full 2.0 V – 5.5 V supply range.
 * **Beta-Multiplier Constant-g_m Biasing:** Designed the supply-independent constant-transconductance biasing circuit to stabilize OTA loop gain and operating points across PVT corners.
-* **Collaborative Scope:** Co-authors implemented the startup circuit, completed the physical layout (0.01086 mm²), and prepared the conference manuscript.
+* **Collaborative Scope:** Co-authors implemented the startup circuit, completed the physical layout, and prepared the conference manuscript.
 
-## Pre-Layout vs. Post-Layout Performance (0.01086 mm² Area)
+## Pre-Layout vs. Post-Layout Performance
 
 | Parameter | Target | Pre-Layout (2 V / 5.5 V TT) | Post-Layout (2 V / 5.5 V TT) |
 | :--- | :--- | :--- | :--- |
