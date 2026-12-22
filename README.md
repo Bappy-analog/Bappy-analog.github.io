@@ -8,12 +8,8 @@ Senior Analog Circuit Design Engineer at ULKASEMI PVT LTD (since May 2025). Prev
 
 ---
 
-## Research Interests
-
-Analog, mixed-signal, and RF/mm-Wave integrated circuit design, including low-dropout regulators (LDOs), sub-1V bandgap voltage references, continuous-time Gm-C filters, high-speed transceivers, and power-amplifier biasing/supply blocks across advanced and mature CMOS/BiCMOS nodes.
-
-<!-- EDIT: add 1-2 sentences on the specific question you want to pursue in a PhD, for example:
-"I am particularly interested in [specific problem, e.g. wide-supply, low-power references and regulators / linearity of Gm-C filters in open PDKs], and how [technique] can improve [metric] under PVT variation." -->
+## Research Focus
+My background is in analog biasing, power management, and verification across commercial CMOS and BiCMOS nodes, and I have been building independent work in RF front-end design. I like working through circuits by hand first, then checking those calculations against EM-modeled passives and multi-corner Spectre simulations rather than just tuning in the simulator. For a Ph.D., I want to focus on low-power RF transceiver circuits and front-end building blocks where passive loss, supply noise, layout parasitics, and PVT variation are dealt with from the start, with interest in moving into higher-frequency and mm-Wave systems.
 
 ---
 
@@ -21,9 +17,9 @@ Analog, mixed-signal, and RF/mm-Wave integrated circuit design, including low-dr
 
 | Project | Technology | Status |
 | :--- | :--- | :--- |
-| **[Wide-Supply (2V–5.5V) Voltage-Mode Bandgap Reference](https://bappy-analog.github.io/project-3.html)**<br>*PTAT/CTAT core, two-stage OTA, beta-multiplier bias* | 180 nm | Paper under review |
-| **[Wide-Input-Range 150 mA Capless LDO](https://bappy-analog.github.io/project-4.html)**<br>*Dual-pass-device + bleeder topology with integrated BGR* | 180 nm | Paper under review |
 | **[5.5 GHz Inductively Degenerated Cascode LNA](https://bappy-analog.github.io/project-1.html)**<br>*Independent RF IC design with lossy-inductor modeling & EMX-extracted spirals (details withheld during review)* | GPDK045 (45 nm CMOS) | Paper Under Review |
+| **[Wide-Supply (2V–5.5V) Voltage-Mode Bandgap Reference](https://bappy-analog.github.io/project-3.html)**<br>*PTAT/CTAT core, two-stage OTA, beta-multiplier bias* | 180nm | Under review |
+| **[Wide-Input-Range 150 mA Capless LDO](https://bappy-analog.github.io/project-4.html)**<br>*Dual-pass-device + bleeder topology with integrated BGR* | 180nm | Under review |
 | **[5 MHz 2nd-Order Tow-Thomas Gm-C Biquad Filter](https://bappy-analog.github.io/project-2.html)**<br>*3.3 V core schematic completed & 7-corner verified; programmable cap bank & layout planned* | SKY130 (3.3 V) | Schematic Done *(Cap Bank & Layout Next)* |
 
 ---
