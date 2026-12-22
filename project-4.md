@@ -4,10 +4,10 @@
 **Timeline:** September 2026 – October 2026 | **Node:** 180nm CMOS | **Status:** Design + Layout *(Conference Submitted)*
 
 ## Overview
-A 150 mA capacitor-free (capless) Low-Dropout (LDO) linear regulator in 180nm CMOS delivering a regulated ~1.5 V output across -40 °C to 125 °C. The system integrates an on-chip wide-supply bandgap reference (BGR) core and supply-independent beta-multiplier biasing with a dual-pass-transistor LDO output stage and adaptive light-load bleeder network to maintain stability and well damped transient response from 1 mA to 150 mA without external output decoupling capacitors.
+A 150 mA capacitor-free (capless) Low-Dropout (LDO) linear regulator in 180nm CMOS delivering a regulated ~1.5 V output across -40 °C to 125 °C. The system integrates an on-chip wide-supply bandgap reference (BGR) core and supply-independent beta-multiplier biasing with a dual-pass-transistor LDO output stage and adaptive light-load bleeder network to maintain stability and well-damped transient response from 1 mA to 150 mA without external output decoupling capacitors.
 
 ## My Contributions
-* **On-Chip Bandgap Reference (BGR) & Beta-Multiplier Biasing:** Designed and verified the wide-supply (2.0 V – 5.5 V) bandgap reference core and supply-independent beta-multiplier biasing network delivering a ~1.21 V reference, 65.3° phase margin, and < 3 mV/°C  total drift across PVT corners.
+* **On-Chip Bandgap Reference (BGR) & Beta-Multiplier Biasing:** Designed and verified the wide-supply (2.0 V – 5.5 V) bandgap reference core and supply-independent beta-multiplier biasing network delivering a ~1.21 V reference, 65.3° phase margin, and < 3 mV  total drift across PVT corners.
 * **Collaborative Scope:** Co-authors designed the dual-pass-transistor LDO core and completed the physical layout and conference manuscript.
 
 ## Electrical Performance Summary
